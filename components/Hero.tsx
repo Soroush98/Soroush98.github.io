@@ -13,8 +13,10 @@ export default function Hero() {
         </h1>
         <p className="hero-sub">
           I’m <span className="hl">Soroosh Esmaeilian</span>, an AI Engineer at{' '}
-          <span className="hl">Identera</span> with an MSc from the University of Calgary. I build,
-          deploy, and support{' '}
+          <span className="hl">Identera</span>, an identity access drift detection platform that
+          helps universities, banks, and fintechs find access that was legitimate when granted but
+          has since become risky. I hold an MSc from the University of Calgary and build, deploy,
+          and support{' '}
           <span className="hl">production LLM applications and agent-based systems</span>, drawing
           on industrial experience shipping multi-task learning anomaly detection on enterprise IoT
           gateways. Based in <span className="hl">Calgary</span>.
