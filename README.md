@@ -1,8 +1,8 @@
 ## Soroosh Esmaeilian
 
-ML Engineer based in Calgary, Canada, available for relocation anywhere in Canada. MSc, Computer Science (University of Calgary).
+AI Engineer at Identera, based in Calgary, Canada. MSc, Computer Science (University of Calgary).
 
-Currently investigating LLMs and RAG systems. Background in PyTorch, anomaly detection on IoT edge, and SDN research.
+Building production LLM and RAG systems. Background in PyTorch, anomaly detection on IoT edge, and SDN research.
 
 This repo is my portfolio site, built with Next.js 16.
 

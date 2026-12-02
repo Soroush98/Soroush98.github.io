@@ -59,9 +59,14 @@ const projects = [
 
 const experience = [
   {
+    title: 'AI Engineer',
+    org: 'Identera',
+    period: 'Nov 2026 to Present',
+  },
+  {
     title: 'Independent AI Engineer',
     org: 'Self-directed · Calgary, CA',
-    period: 'Jan 2026 to Present',
+    period: 'Jan 2026 to Nov 2026',
     details:
       'Designing and shipping production AI systems end to end — PrimaV2, Granted, and a multi-country rental-data Actor on the Apify Store.',
     highlights: [
@@ -176,9 +181,9 @@ export default function Home() {
             <div className="about-grid">
               <div className="about-body">
                 <p>
-                  <span className="hl">Machine Learning Engineer</span> with an MSc in Computer
+                  <span className="hl">AI Engineer at Identera</span> with an MSc in Computer
                   Science from the University of Calgary. As part of a three-person team, I designed
-                  and deployed an
+                  and deployed a
                   <span className="hl"> multi-task learning anomaly detection model</span> running
                   on IoT gateway devices for enterprise clients.
                 </p>
@@ -194,14 +199,6 @@ export default function Home() {
                   and full-stack development (
                   <span className="hl">Next.js, FastAPI, PostgreSQL</span>).
                 </p>
-                <p>
-                  I’m based in <span className="hl">Calgary</span> and{' '}
-                  <span className="accent">available for relocation anywhere in Canada</span>.
-                  Alongside ML and LLM engineering, I’m open to{' '}
-                  <span className="hl">junior IT support and system administrator</span> roles,
-                  backed by networking fundamentals from my MSc research in software-defined
-                  networking and by deploying and supporting my own services in production.
-                </p>
               </div>
               <div className="stat-grid">
                 <div className="stat">
@@ -209,7 +206,7 @@ export default function Home() {
                   <div className="stat-label">Years in ML &amp; AI</div>
                 </div>
                 <div className="stat">
-                  <div className="stat-num">3</div>
+                  <div className="stat-num">20+</div>
                   <div className="stat-label">Production apps shipped</div>
                 </div>
                 <div className="stat">
@@ -306,9 +303,8 @@ export default function Home() {
                 <div className="section-tag">07 · Contact</div>
                 <h2>Let’s build something.</h2>
                 <p>
-                  Open to ML engineering, LLM/RAG, and full-stack product roles, as well as junior
-                  IT support and system administrator roles. Based in Calgary, available for
-                  relocation anywhere in Canada.
+                  AI Engineer at Identera, based in Calgary. Always up for a conversation about LLM
+                  systems, RAG, and applied ML.
                 </p>
               </div>
               <span className="section-meta">/reach-out</span>

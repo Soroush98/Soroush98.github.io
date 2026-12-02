@@ -18,9 +18,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Soroosh Esmaeilian · ML Engineer · LLMs · RAG',
+  title: 'Soroosh Esmaeilian · AI Engineer · LLMs · RAG',
   description:
-    'Machine Learning Engineer building production LLM and RAG systems. MSc, University of Calgary. Based in Calgary — open to relocation anywhere in Canada.',
+    'AI Engineer at Identera building production LLM and RAG systems. MSc, University of Calgary. Based in Calgary.',
 };
 
 // Static export to GitHub Pages can't set HTTP response headers, so the

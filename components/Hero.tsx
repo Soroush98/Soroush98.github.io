@@ -6,19 +6,18 @@ export default function Hero() {
       <div className="hero-copy">
         <div className="hero-eyebrow">
           <span className="dot" aria-hidden />
-          Open to ML / LLM engineering &amp; IT roles
+          AI Engineer at Identera
         </div>
         <h1>
-          ML Engineer <span className="grad">shipping production LLMs &amp; RAG</span>.
+          AI Engineer <span className="grad">shipping production LLMs &amp; RAG</span>.
         </h1>
         <p className="hero-sub">
-          I’m <span className="hl">Soroosh Esmaeilian</span>, a Machine Learning Engineer with an
-          MSc from the University of Calgary. I build, deploy, and support{' '}
+          I’m <span className="hl">Soroosh Esmaeilian</span>, an AI Engineer at{' '}
+          <span className="hl">Identera</span> with an MSc from the University of Calgary. I build,
+          deploy, and support{' '}
           <span className="hl">production LLM applications and agent-based systems</span>, drawing
           on industrial experience shipping multi-task learning anomaly detection on enterprise IoT
-          gateways. Based in <span className="hl">Calgary</span> and{' '}
-          <span className="hl">available for relocation anywhere in Canada</span> — also open to
-          junior IT support and system administrator roles.
+          gateways. Based in <span className="hl">Calgary</span>.
         </p>
         <div className="hero-ctas">
           <a href="#work" className="btn btn-primary">
@@ -86,7 +85,7 @@ export default function Hero() {
               <circle cx="12" cy="12" r="9" />
               <path d="M12 7v5l3 3" />
             </svg>
-            Available now
+            At Identera since Nov 2026
           </span>
         </div>
       </div>
@@ -104,7 +103,7 @@ export default function Hero() {
           </div>
           <div className="profile-id">
             <div className="pname">Soroosh Esmaeilian</div>
-            <div className="pmeta">ML Engineer · LLMs · RAG</div>
+            <div className="pmeta">AI Engineer · LLMs · RAG</div>
           </div>
         </div>
         <div className="profile-row">
@@ -112,8 +111,8 @@ export default function Hero() {
           <span className="v">Calgary, CA</span>
         </div>
         <div className="profile-row">
-          <span className="k">Relocation</span>
-          <span className="v">Anywhere in Canada</span>
+          <span className="k">Company</span>
+          <span className="v accent">Identera</span>
         </div>
         <div className="profile-row">
           <span className="k">Education</span>
@@ -126,14 +125,6 @@ export default function Hero() {
         <div className="profile-row">
           <span className="k">Stack</span>
           <span className="v">Python · TS · Postgres</span>
-        </div>
-        <div className="profile-row">
-          <span className="k">Status</span>
-          <span className="v accent">Open to roles</span>
-        </div>
-        <div className="profile-row">
-          <span className="k">Also open to</span>
-          <span className="v">IT support · SysAdmin</span>
         </div>
         <div className="profile-tags">
           <span className="profile-tag">claude-api</span>
